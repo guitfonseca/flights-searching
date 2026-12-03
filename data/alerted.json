@@ -36,35 +36,35 @@
   "preco": 3049
  },
  "SAO-POA": {
-  "date": "2026-11-28",
-  "preco": 121
+  "date": "2026-12-03",
+  "preco": 275
  },
  "SAO-IGU": {
   "date": "2026-10-30",
   "preco": 523
  },
  "SAO-FLN": {
-  "date": "2026-11-28",
-  "preco": 259
+  "date": "2026-12-03",
+  "preco": 313
  },
  "RIO-MAO": {
   "date": "2026-11-14",
   "preco": 994
  },
  "SAO-BEL": {
-  "date": "2026-11-28",
+  "date": "2026-12-03",
   "preco": 591
  },
  "SAO-NYC": {
-  "date": "2026-11-28",
-  "preco": 2694
+  "date": "2026-12-03",
+  "preco": 2712
  },
  "SAO-MCZ": {
   "date": "2026-11-29",
   "preco": 632
  },
  "SAO-NAT": {
-  "date": "2026-11-28",
+  "date": "2026-12-03",
   "preco": 666
  },
  "SAO-LIS": {
