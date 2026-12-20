@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T12:16+00:00",
+ "updated_at": "2026-12-20T17:23+00:00",
  "routes": [
   {
    "origem": "SAO",
@@ -623,6 +623,25 @@
    "google": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20CNF%20to%20IGU%20on%202027-03-02%20through%202027-03-04"
   },
   {
+   "origem": "RIO",
+   "origem_nome": "Rio (GIG/SDU)",
+   "destino": "MAO",
+   "destino_nome": "Manaus",
+   "grupo": "nacional",
+   "preco": 898,
+   "onibus": 260,
+   "custo": 1158,
+   "ida": "2027-02-28",
+   "volta": "2027-03-02",
+   "escalas": 2,
+   "cia": "LA",
+   "mediana": 1448.0,
+   "promo": false,
+   "motivos": [],
+   "aviasales": "https://www.aviasales.com/search/RIO2802MAO02031?t=LA18038523001803893700000750GIGCWBGRUMAO18039507001803968700000240MAOGIG_b116e50b43bcf055710917f659a4eace_13202&search_date=20122026&expected_price_uuid=01a293fe-1349-8030-a356-9256c5673ae4&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=OPPB15Sg86S2wVRvgz0zrQ&expected_price_source=share&expected_price_currency=brl&expected_price=898",
+   "google": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GIG%20to%20MAO%20on%202027-02-28%20through%202027-03-02"
+  },
+  {
    "origem": "VCP",
    "origem_nome": "Campinas (Viracopos)",
    "destino": "IGU",
@@ -773,25 +792,6 @@
    "motivos": [],
    "aviasales": "https://www.aviasales.com/search/RIO0203MCZ04031?t=AD18040209001804066500000760GIGCNFRECMCZ18041271001804150800000395MCZVCPGIG_192b6fe915566d605b16eb15009789c2_15836&search_date=17122026&expected_price_uuid=01a28514-9912-8030-2d7c-45a9975946b6&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=L0tnelvQgGn1QIoIZEwQGQ&expected_price_source=share&expected_price_currency=brl&expected_price=1076",
    "google": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GIG%20to%20MCZ%20on%202027-03-02%20through%202027-03-04"
-  },
-  {
-   "origem": "RIO",
-   "origem_nome": "Rio (GIG/SDU)",
-   "destino": "MAO",
-   "destino_nome": "Manaus",
-   "grupo": "nacional",
-   "preco": 1078,
-   "onibus": 260,
-   "custo": 1338,
-   "ida": "2027-04-01",
-   "volta": "2027-04-04",
-   "escalas": 0,
-   "cia": "G3",
-   "mediana": 1448.0,
-   "promo": false,
-   "motivos": [],
-   "aviasales": "https://www.aviasales.com/search/RIO0104MAO04041?t=G318065649001806576300000250GIGMAO18068385001806856200000235MAOGIG_a8c4fd45faaf34035db150cb7d1593f3_15809&search_date=19122026&expected_price_uuid=01a28c8b-5820-8030-a676-3afda4c18e12&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=IubVfm-W3xudj-9gjgqtcw&expected_price_source=share&expected_price_currency=brl&expected_price=1078",
-   "google": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GIG%20to%20MAO%20on%202027-04-01%20through%202027-04-04"
   },
   {
    "origem": "BHZ",
@@ -1079,6 +1079,25 @@
    "google": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GRU%20to%20LIM%20on%202027-02-01%20through%202027-02-07"
   },
   {
+   "origem": "RIO",
+   "origem_nome": "Rio (GIG/SDU)",
+   "destino": "MVD",
+   "destino_nome": "Montevidéu",
+   "grupo": "america_do_sul",
+   "preco": 1624,
+   "onibus": 260,
+   "custo": 1884,
+   "ida": "2027-01-24",
+   "volta": "2027-01-28",
+   "escalas": 1,
+   "cia": "AD",
+   "mediana": 1492.0,
+   "promo": false,
+   "motivos": [],
+   "aviasales": "https://www.aviasales.com/search/RIO2401MVD28011?t=AD18007716001800797100000425GIGCNFMVD18011456401801155600000166MVDGIG_2ec023ababf6a99e62b9402e2f8f37ac_23884&search_date=20122026&expected_price_uuid=01a2942a-3e46-8030-a255-e68092d5db8b&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=KZx__RessOvD9GDUoyQEZQ&expected_price_source=share&expected_price_currency=brl&expected_price=1624",
+   "google": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GIG%20to%20MVD%20on%202027-01-24%20through%202027-01-28"
+  },
+  {
    "origem": "SAO",
    "origem_nome": "São Paulo (GRU/CGH)",
    "destino": "MVD",
@@ -1191,25 +1210,6 @@
    "motivos": [],
    "aviasales": "https://www.aviasales.com/search/BHZ0503SCL12031?t=H218042711001804352700001360CNFGRUSCL18048375001804873500000600SCLGRUCNF_c7e082ce2954dee23255046d48208c22_29878&search_date=17122026&expected_price_uuid=01a285d2-d81a-8040-2298-9fc729047448&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=l-UmRbeiEYg_QHbbXZPeYA&expected_price_source=share&expected_price_currency=brl&expected_price=2031",
    "google": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20CNF%20to%20SCL%20on%202027-03-05%20through%202027-03-12"
-  },
-  {
-   "origem": "RIO",
-   "origem_nome": "Rio (GIG/SDU)",
-   "destino": "MVD",
-   "destino_nome": "Montevidéu",
-   "grupo": "america_do_sul",
-   "preco": 2121,
-   "onibus": 260,
-   "custo": 2381,
-   "ida": "2026-12-20",
-   "volta": "2026-12-21",
-   "escalas": 0,
-   "cia": "JA",
-   "mediana": 1492.0,
-   "promo": false,
-   "motivos": [],
-   "aviasales": "https://www.aviasales.com/search/RIO2012MVD21121?t=JA17977608001797772200000190GIGMVD17978622001797872400000170MVDGIG_415d960d62caeb8dfd4a0ce492cdd43b_31199&search_date=20122026&expected_price_uuid=01a292e5-28a1-8040-2764-a885d4d2cc46&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=EKHnXRp3jMr5hmu_goSUKg&expected_price_source=share&expected_price_currency=brl&expected_price=2121",
-   "google": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GIG%20to%20MVD%20on%202026-12-20%20through%202026-12-21"
   },
   {
    "origem": "BHZ",
@@ -1801,25 +1801,6 @@
    "google": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20CNF%20to%20LIS%20on%202027-02-08%20through%202027-02-18"
   },
   {
-   "origem": "VCP",
-   "origem_nome": "Campinas (Viracopos)",
-   "destino": "BCN",
-   "destino_nome": "Barcelona",
-   "grupo": "europa",
-   "preco": 4931,
-   "onibus": 70,
-   "custo": 5001,
-   "ida": "2027-02-15",
-   "volta": "2027-02-22",
-   "escalas": 1,
-   "cia": "AD",
-   "mediana": 4859,
-   "promo": false,
-   "motivos": [],
-   "aviasales": "https://www.aviasales.com/search/VCP1502BCN22021?t=AD18027141001802779800000855VCPLISBCN18032904001803345600001160BCNLISVCP_f8b59baefd4a2f9f49d9659711776214_72566&search_date=17122026&expected_price_uuid=01a28439-a8d2-8030-aeca-34c6414bcef3&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xD5sNoW8BbSYQhzIhxb8ZQ&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=brl&expected_price=4931",
-   "google": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20VCP%20to%20BCN%20on%202027-02-15%20through%202027-02-22"
-  },
-  {
    "origem": "RIO",
    "origem_nome": "Rio (GIG/SDU)",
    "destino": "ROM",
@@ -1856,6 +1837,25 @@
    "motivos": [],
    "aviasales": "https://www.aviasales.com/search/SAO1601YTO31011?t=WS18001416001800224400001500VCPGIGSDUBSBBOGYYZ18014091001801496700001340YHMYYCGRU_e5b119a2b62eea0dac55c7bd237243d0_74005&search_date=16122026&expected_price_uuid=01a27e93-e312-8040-2f3c-fdc4a74ed8a3&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=31LO9qvw6Z2CNdTWPck0Lg&expected_price_source=share&expected_price_currency=brl&expected_price=5128",
    "google": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20VCP%20to%20YYZ%20on%202027-01-16%20through%202027-01-31"
+  },
+  {
+   "origem": "VCP",
+   "origem_nome": "Campinas (Viracopos)",
+   "destino": "BCN",
+   "destino_nome": "Barcelona",
+   "grupo": "europa",
+   "preco": 5106,
+   "onibus": 70,
+   "custo": 5176,
+   "ida": "2027-02-15",
+   "volta": "2027-02-22",
+   "escalas": 1,
+   "cia": "TP",
+   "mediana": 4859,
+   "promo": false,
+   "motivos": [],
+   "aviasales": "https://www.aviasales.com/search/VCP1502BCN22021?t=AD18027141001802779800000855VCPLISBCN18032787001803323400000985BCNOPOVCP_41c7691f58f87bfd614760df34053031_75138&search_date=17122026&expected_price_uuid=01a28439-a8d2-8031-6306-4e811526524f&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Vuqq0UgLcQC6bk_qUaBhKw&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=brl&expected_price=5106",
+   "google": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20VCP%20to%20BCN%20on%202027-02-15%20through%202027-02-22"
   },
   {
    "origem": "RIO",
@@ -2091,18 +2091,18 @@
    "destino": "LON",
    "destino_nome": "Londres",
    "grupo": "europa",
-   "preco": 9275,
+   "preco": 8847,
    "onibus": 260,
-   "custo": 9535,
-   "ida": "2027-01-02",
-   "volta": "2027-01-23",
-   "escalas": 3,
+   "custo": 9107,
+   "ida": "2027-01-11",
+   "volta": "2027-01-15",
+   "escalas": 2,
    "cia": "AD",
    "mediana": 6731,
    "promo": false,
    "motivos": [],
-   "aviasales": "https://www.aviasales.com/search/RIO0201LON23011?t=AD17989155001799082600002605GIGVCPGRUMADTNGLGW18006837001800750300001290STNMADVCPGIG_12381e9a8bca02134f05434fc29620d0_133368&search_date=14122026&expected_price_uuid=01a27330-862f-8031-6054-7d475e3a2b4e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=6U-1mKpY_MeFDhxqh_4vcA&expected_price_source=share&expected_price_currency=brl&expected_price=9275",
-   "google": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20GIG%20to%20LGW%20on%202027-01-02%20through%202027-01-23"
+   "aviasales": "https://www.aviasales.com/search/RIO1101LON15011?t=LA17996619001799764500001530SDUGRUBOGLHR18000114001800085200001410STNOPOMADGRUGIG_b12c5be10972076bb4e9496df59b0c40_130127&search_date=20122026&expected_price_uuid=01a2942c-58c1-8040-2ceb-e6922a1fc40c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=MBMTXGt7cPonat2O5Yqd7Q&expected_price_source=share&expected_price_currency=brl&expected_price=8847",
+   "google": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=Flights%20from%20SDU%20to%20LHR%20on%202027-01-11%20through%202027-01-15"
   }
  ]
 }
